@@ -23,8 +23,3 @@ SFMA is a beginner friendly program that performs various Static file analysis o
 
 1. Search for strings with API names, URLs, IP Address or domain names.
 2. Finds potential registry path usage, file path usage 
-
-## 6 - Report Generation
-
-1. After performing the scan, report will be generated from the data collected and saved in a clean HTML output 
-2. Output file name format will be `filename_DDMMYYYY_HHmmSS.html`

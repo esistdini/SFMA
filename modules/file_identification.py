@@ -6,4 +6,4 @@ from magic import magic
 def file_type(filename):
     
     file_mime = magic.from_file(filename,mime=True)
-    return file_mime
+    print(file_mime)
